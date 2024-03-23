@@ -61,5 +61,55 @@
 				"link": "writing-your-script"
 			}
 		]
+	},
+	{
+		"text": "Epic Showdowns",
+		"items": [
+			{
+				"text": "Choosing Your Godzilla",
+				"link": "choosing-your-godzilla"
+			},
+			{
+				"text": "Designing Other Kaiju",
+				"link": "designing-other-kaiju"
+			},
+			{
+				"text": "The Art of Destruction",
+				"link": "the-art-of-destruction"
+			},
+			{
+				"text": "Creating Convincing Miniatures",
+				"link": "creating-convincing-miniatures"
+			},
+			{
+				"text": "Crafting the Look",
+				"link": "crafting-the-look"
+			}
+		]
+	},
+	{
+		"text": "Roar",
+		"items": [
+			{
+				"text": "The Sound of Godzilla",
+				"link": "the-sound-of-godzilla"
+			},
+			{
+				"text": "Kaiju Sounds",
+				"link": "kaiju-sounds"
+			},
+			{
+				"text": "Musical Scores",
+				"link": "musical-scores"
+			},
+			{
+				"text": "Sound Effects",
+				"link": "sound-effects"
+			},
+			{
+				"text": "The Art of Silence",
+				"link": "the-art-of-silence"
+			}
+		]
 	}
 ]
