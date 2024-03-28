@@ -40,6 +40,6 @@ One unique aspect of a Godzilla script is writing kaiju battles. These scenes sh
 
 While kaiju battles are a significant part of a Godzilla film, don't neglect smaller character moments and dialogues. These scenes provide depth to your characters and give the audience a break from the action.
 
-## Final Thoughts on Scriptwriting {.doc-heading}
+## Final Thoughts on Script Writing {.doc-heading}
 
 Writing a script for a Godzilla film is a balancing act between spectacle and substance. While the kaiju battles provide the spectacle, the human characters and their stories provide the substance. By weaving these elements together into a cohesive narrative, you can create a Godzilla film that is both thrilling and emotionally engaging.
