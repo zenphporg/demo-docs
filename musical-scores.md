@@ -1,5 +1,5 @@
 ---
-title: Musical Scoresv - Setting the Mood of Your Godzilla Film
+title: Musical Scores - Setting the Mood of Your Godzilla Film
 description: Exploring the importance of musical scores in setting the tone, enhancing emotions, and accentuating key moments in your Godzilla film.
 category: Roar
 tags:
