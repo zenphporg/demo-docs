@@ -8,15 +8,15 @@ tags:
   - Doczilla
 ---
 
-# {{ $frontmatter.title }} {.doc-heading}
+# {{ $frontmatter.title }}
 
 [[toc]]
 
-## Learn How to Decorate Your Docz {.doc-heading}
+## Learn How to Decorate Your Docz
 
 Because Doczilla is built on Vitepress is comes with a lot of cool features right out of the box.
 
-### Stateful Containers {.doc-heading}
+### Stateful Containers
 
 Use these colorful containers to generate stateful messages for your users anytime you need to draw attention to a specific area of your docz.
 
@@ -44,7 +44,7 @@ Use the GitHub container spec by default, these work the best under this package
 > [!danger]
 > Scripta periculis ei eam, te pro movet reformidans. Scripta periculis ei eam, te pro movet reformidans. Qui gloriatur scribentur et, id velit verear mel, cum no porro debet.
 
-### API Abstract {.doc-heading}
+### API Abstract
 
 While this container can be used for any purpose, it was designed specifically for API requirement notation. Use it like so:
 
@@ -70,7 +70,7 @@ While this container can be used for any purpose, it was designed specifically f
 
 :::
 
-### Code Groups {.doc-heading}
+### Code Groups
 
 For those who need to display clode blocks in different programming languages you can use the Code Group Container extension to easily create multiple language variations.
 
@@ -84,7 +84,7 @@ Generate these like so:
  * @type {import('vitepress').UserConfig}
  */
 const config = {
-	// ...
+  // ...
 };
 
 export default config;
@@ -94,7 +94,7 @@ export default config;
 import type { UserConfig } from 'vitepress';
 
 const config: UserConfig = {
-	// ...
+  // ...
 };
 
 export default config;
@@ -112,7 +112,7 @@ This will produce the below Code Group container.
  * @type {import('vitepress').UserConfig}
  */
 const config = {
-	// ...
+  // ...
 };
 
 export default config;
@@ -122,7 +122,7 @@ export default config;
 import type { UserConfig } from 'vitepress';
 
 const config: UserConfig = {
-	// ...
+  // ...
 };
 
 export default config;
