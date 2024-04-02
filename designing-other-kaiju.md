@@ -8,30 +8,30 @@ tags:
   - Godzilla Universe
 ---
 
-# {{ $frontmatter.title }} {.doc-heading}
+# {{ $frontmatter.title }}
 
 [[toc]]
 
-## Other Kaiju in Your Movie {.doc-heading}
+## Other Kaiju in Your Movie
 
 While Godzilla is the star, other kaiju can add depth and variety to your movie. Whether allies or adversaries, these kaiju can offer unique visual designs and exciting battle scenarios.
 
-## Types of Kaiju {.doc-heading}
+## Types of Kaiju
 
 There are various types of kaiju you can introduce, from ancient creatures like Mothra and King Ghidorah to human-made kaiju like Mechagodzilla. You could also create entirely new kaiju.
 
-## Designing Your Kaiju {.doc-heading}
+## Designing Your Kaiju
 
 When designing your kaiju, consider its origins, abilities, and role in the story. Also, think about its visual design. What makes your kaiju stand out? Is it armored, winged, multi-headed, or does it have a unique trait?
 
-## Kaiju Origins and Motivations {.doc-heading}
+## Kaiju Origins and Motivations
 
 The origins and motivations of your kaiju can affect its behavior and role in the story. Is it a natural creature or a man-made weapon? Is it a protector, a destroyer, or a neutral force?
 
-## Kaiju Interactions {.doc-heading}
+## Kaiju Interactions
 
 Consider how your kaiju interact with Godzilla and each other. Are they allies, enemies, or indifferent? These interactions can lead to thrilling battles or unexpected alliances.
 
-## Creating Your Kaiju {.doc-heading}
+## Creating Your Kaiju
 
 Creating your kaiju is an opportunity to expand the world of your Godzilla movie. By designing unique, memorable kaiju, you can add an extra layer of excitement and intrigue to your film.

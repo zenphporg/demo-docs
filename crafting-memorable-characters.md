@@ -8,30 +8,30 @@ tags:
   - Godzilla Characters
 ---
 
-# {{ $frontmatter.title }} {.doc-heading}
+# {{ $frontmatter.title }}
 
 [[toc]]
 
-## People Amidst the Chaos {.doc-heading}
+## People Amidst the Chaos
 
 While Godzilla and its kaiju co-stars are undoubtedly the main attractions, human characters play a crucial role in every Godzilla movie. These characters provide a personal perspective and emotional grounding amidst the cataclysmic events.
 
-## The Spectrum of Characters {.doc-heading}
+## The Spectrum of Characters
 
 Godzilla films have a wide variety of human characters, from scientists and military personnel to reporters, politicians, and ordinary people caught up in extraordinary circumstances. Each character provides a different viewpoint on the events and helps build a multi-dimensional narrative.
 
-## Character Goals and Motivations {.doc-heading}
+## Character Goals and Motivations
 
 Every character needs a goal or motivation. For some, it might be stopping Godzilla or figuring out where it came from. Others might be more concerned with protecting their loved ones or coping with the devastation. These goals drive the characters' actions and shape their development throughout the film.
 
-## Character Arcs and Development {.doc-heading}
+## Character Arcs and Development
 
 Character development is a key aspect of storytelling. How does the encounter with Godzilla and other kaiju change your characters? Maybe the events force them to confront their fears, rethink their views, or step up to challenges they never thought they'd face.
 
-## Relatability and Emotional Engagement {.doc-heading}
+## Relatability and Emotional Engagement
 
 Making your characters relatable is crucial for engaging the audience. While the audience members may not have experienced a kaiju attack, they can connect with feelings of fear, confusion, determination, and hope. By imbuing your characters with emotions and personal struggles, you can make the viewers care about what happens to them.
 
-## Memorable Characters in Your Film {.doc-heading}
+## Memorable Characters in Your Film
 
 When creating characters for your Godzilla film, think about their roles in the story and their interactions with both Godzilla and each other. Consider their personalities, backgrounds, and motivations. Most importantly, remember that your characters are the emotional core of your film. Through their eyes, the audience will experience the wonder, terror, and awe of a world where Godzilla exists.
