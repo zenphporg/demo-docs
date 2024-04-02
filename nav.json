@@ -1,115 +1,15 @@
 [
-	{
-		"text": "Introduction",
-		"items": [
-			{
-				"text": "Getting Started",
-				"link": "getting-started"
-			},
-			{
-				"text": "UI Helpers",
-				"link": "ui-helpers"
-			}
-		]
-	},
-	{
-		"text": "Unleashing the Beast",
-		"items": [
-			{
-				"text": "Origins and Evolutions",
-				"link": "origins-and-evolutions"
-			},
-			{
-				"text": "Designing the King",
-				"link": "designing-the-king"
-			},
-			{
-				"text": "Godzilla's Roar",
-				"link": "godzillas-roar"
-			},
-			{
-				"text": "The Atomic Breath",
-				"link": "the-atomic-breath"
-			},
-			{
-				"text": "Understanding the Kaiju",
-				"link": "understanding-the-kaiju"
-			}
-		]
-	},
-	{
-		"text": "Enter the Humans",
-		"items": [
-			{
-				"text": "Finding Your Story",
-				"link": "finding-your-story"
-			},
-			{
-				"text": "Crafting Memorable Characters",
-				"link": "crafting-memorable-characters"
-			},
-			{
-				"text": "Establishing the Stakes",
-				"link": "establishing-the-stakes"
-			},
-			{
-				"text": "Settings the Scene",
-				"link": "settings-the-scene"
-			},
-			{
-				"text": "Writing Your Script",
-				"link": "writing-your-script"
-			}
-		]
-	},
-	{
-		"text": "Epic Showdowns",
-		"items": [
-			{
-				"text": "Choosing Your Godzilla",
-				"link": "choosing-your-godzilla"
-			},
-			{
-				"text": "Designing Other Kaiju",
-				"link": "designing-other-kaiju"
-			},
-			{
-				"text": "The Art of Destruction",
-				"link": "the-art-of-destruction"
-			},
-			{
-				"text": "Creating Convincing Miniatures",
-				"link": "creating-convincing-miniatures"
-			},
-			{
-				"text": "Crafting the Look",
-				"link": "crafting-the-look"
-			}
-		]
-	},
-	{
-		"text": "Roar",
-		"items": [
-			{
-				"text": "The Sound of Godzilla",
-				"link": "the-sound-of-godzilla"
-			},
-			{
-				"text": "Kaiju Sounds",
-				"link": "kaiju-sounds"
-			},
-			{
-				"text": "Musical Scores",
-				"link": "musical-scores"
-			},
-			{
-				"text": "Sound Effects",
-				"link": "sound-effects"
-			},
-			{
-				"text": "The Art of Silence",
-				"link": "the-art-of-silence"
-			}
-		]
-	}
+  {
+    "text": "Introduction",
+    "items": [
+      {
+        "text": "Getting Started",
+        "link": "getting-started"
+      },
+      {
+        "text": "UI Helpers",
+        "link": "ui-helpers"
+      }
+    ]
+  }
 ]
