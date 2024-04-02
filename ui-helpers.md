@@ -8,13 +8,13 @@ tags:
   - Doczilla
 ---
 
-# {{ $frontmatter.title }} {.doc-heading}
+# {{ $frontmatter.title }}
 
 [[toc]]
 
-## Learn How to Manage Your Docs {.doc-heading}
+## Learn How to Manage Your Docs
 
-### Containers {.doc-heading}
+### Containers
 
 > [!note]
 > Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.

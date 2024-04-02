@@ -7,11 +7,11 @@ tags:
   - welcome
 ---
 
-# {{ $frontmatter.title }} {.doc-heading}
+# {{ $frontmatter.title }}
 
 [[toc]]
 
-## Welcome to Doczilla {.doc-heading}
+## Welcome to Doczilla
 
 ```php
 /**
